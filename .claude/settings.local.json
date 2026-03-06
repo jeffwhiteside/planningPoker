@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git ls-tree -r HEAD)",
+      "Bash(npm install:*)",
+      "Bash(timeout 3 node:*)",
+      "Bash(npx vite:*)",
+      "Bash(npm run:*)",
+      "Bash(start:*)",
+      "Bash(git commit:*)",
+      "Bash(node:*)",
+      "Bash(curl:*)",
+      "WebSearch",
+      "WebFetch(domain:en.wikipedia.org)"
+    ]
+  }
+}
